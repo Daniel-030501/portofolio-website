@@ -1,0 +1,27 @@
+{
+  "name": "daniel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portofolio Daniel — HTML5, Tailwind CSS, dan JavaScript.",
+  "type": "module",
+  "scripts": {
+    "css": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "css:watch": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "dev": "npm run css && node scripts/serve.mjs",
+    "build": "npm run css && node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --dist",
+    "check": "node --check assets/js/main.js && node --check scripts/build.mjs && node --check scripts/serve.mjs",
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@playwright/test": "1.65.2",
+    "@tailwindcss/cli": "4.3.5",
+    "sharp": "0.35.6",
+    "tailwindcss": "4.3.5"
+  }
+}

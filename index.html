@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121411" />
+    <meta name="description" content="Portofolio Daniel, web developer yang membangun website cepat, responsif, dan menyenangkan dengan HTML5, Tailwind CSS, dan JavaScript." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Daniel — Web Developer" />
+    <meta property="og:description" content="Kode yang rapi. Pengalaman yang berarti. Jelajahi karya dan ide Daniel." />
+    <title>Daniel — Web Developer</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script src="./assets/js/main.js" defer></script>
+  </head>
+  <body class="bg-ink text-paper antialiased">
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6" /></symbol>
+      <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6" /></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" /></symbol>
+    </svg>
+
+    <header class="site-header page-shell" id="top">
+      <a class="brand inline-flex items-center gap-3" href="#beranda" aria-label="Daniel, beranda">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2h23l9 9v16l-9 7H2V2Zm10 9v14h12V11H12Z" /><path fill="#a6c950" d="m25 2 9 9h-9V2Zm-1 23h10l-9 9-1-9Z" /></svg>
+        <span>daniel.</span>
+      </a>
+
+      <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Buka menu navigasi" hidden>
+        <span class="menu-line"></span><span class="menu-line"></span>
+      </button>
+
+      <nav class="site-nav flex items-center" id="site-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="#beranda" aria-current="location">Beranda</a>
+        <a class="nav-link" href="#proyek">Proyek</a>
+        <a class="nav-link" href="#tentang">Tentang</a>
+        <a class="button button-outline nav-contact" href="#kontak">Mari ngobrol <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-shell" id="beranda" aria-labelledby="hero-heading">
+        <div class="hero-main grid items-center">
+          <div class="hero-copy relative z-10">
+            <h1 id="hero-heading">Kode yang rapi.<br /><span class="text-lime">Pengalaman<br class="hero-break" /> yang berarti.</span></h1>
+            <p class="hero-description text-muted">Halo, saya Daniel. Web developer yang mengubah ide menjadi website yang cepat, responsif, dan menyenangkan untuk digunakan.</p>
+            <div class="hero-actions flex flex-wrap items-center gap-6 sm:gap-9">
+              <a class="button button-primary" href="#proyek">Lihat proyek <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></a>
+              <a class="text-link" href="#tentang">Tentang saya <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></a>
+            </div>
+            <p class="hero-stack uppercase text-muted">HTML5 / Tailwind CSS / JavaScript</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img src="./assets/images/daniel-ribbon.webp" width="1000" height="1000" alt="" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+        <div class="hero-foot flex flex-wrap items-center justify-between gap-5 border-b border-line">
+          <p>Dirancang dengan rasa. Dibangun dengan logika.</p>
+          <a class="scroll-link inline-flex items-center gap-4 text-muted" href="#proyek">Gulir ke bawah <svg class="icon" aria-hidden="true"><use href="#arrow-down" /></svg></a>
+        </div>
+      </section>
+
+      <section class="projects page-shell section-space" id="proyek" aria-labelledby="projects-heading">
+        <div class="section-heading grid gap-6 md:grid-cols-2 md:items-end">
+          <div>
+            <p class="section-index text-lime">01 / Proyek</p>
+            <h2 id="projects-heading">Pilihan karya.</h2>
+          </div>
+          <p class="section-intro text-muted">Eksplorasi ide, desain, dan kode. Berikut beberapa proyek konsep pilihan.</p>
+        </div>
+
+        <div class="project-grid grid gap-12 md:grid-cols-2 md:gap-7">
+          <article class="project" aria-labelledby="ruang-title">
+            <a class="project-image-link block" href="#detail-ruang" data-project="ruang" aria-label="Lihat detail proyek Ruang Studio">
+              <img class="project-image w-full" src="./assets/images/ruang-studio.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Konsep website Ruang Studio dengan bangunan beton modern, pepohonan, dan tipografi minimalis." />
+              <span class="project-image-hint">Lihat detail <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></span>
+            </a>
+            <div class="project-title-row flex items-center justify-between gap-4">
+              <h3 id="ruang-title"><a href="#detail-ruang" data-project="ruang">Ruang Studio</a></h3>
+              <a class="round-link" href="#detail-ruang" data-project="ruang" aria-label="Detail Ruang Studio"><svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></a>
+            </div>
+            <p class="project-description text-muted">Website studio arsitektur yang tenang dan berkarakter.</p>
+            <p class="project-type text-lime">Proyek konsep</p>
+            <ul class="tech-list flex flex-wrap gap-2" aria-label="Teknologi Ruang Studio"><li>HTML5</li><li>Tailwind CSS</li><li>JavaScript</li></ul>
+            <details class="project-fallback" id="detail-ruang">
+              <summary>Ringkasan proyek</summary>
+              <p>Eksplorasi website studio arsitektur dengan tata letak editorial, hierarki tipografi, dan galeri yang responsif. Proyek ini merupakan contoh konsep, bukan proyek klien atau demo yang sudah dipublikasikan.</p>
+            </details>
+          </article>
+
+          <article class="project" aria-labelledby="taskflow-title">
+            <a class="project-image-link block" href="#detail-taskflow" data-project="taskflow" aria-label="Lihat detail proyek Taskflow">
+              <img class="project-image w-full" src="./assets/images/taskflow.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Konsep antarmuka Taskflow pada latar lavender dengan papan tugas dalam tiga kolom." />
+              <span class="project-image-hint">Lihat detail <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></span>
+            </a>
+            <div class="project-title-row flex items-center justify-between gap-4">
+              <h3 id="taskflow-title"><a href="#detail-taskflow" data-project="taskflow">Taskflow</a></h3>
+              <a class="round-link" href="#detail-taskflow" data-project="taskflow" aria-label="Detail Taskflow"><svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg></a>
+            </div>
+            <p class="project-description text-muted">Aplikasi pengelola tugas untuk hari yang lebih terarah.</p>
+            <p class="project-type text-lime">Proyek konsep</p>
+            <ul class="tech-list flex flex-wrap gap-2" aria-label="Teknologi Taskflow"><li>HTML5</li><li>Tailwind CSS</li><li>JavaScript</li></ul>
+            <details class="project-fallback" id="detail-taskflow">
+              <summary>Ringkasan proyek</summary>
+              <p>Eksplorasi antarmuka pengelola tugas dengan papan kanban, status yang jelas, dan komponen yang konsisten. Proyek ini merupakan contoh konsep, bukan aplikasi yang sudah dipublikasikan.</p>
+            </details>
+          </article>
+        </div>
+
+        <p class="project-outro border-t border-line text-muted">Karya selanjutnya dimulai dari sebuah percakapan. <a class="inline-link text-lime" href="#kontak">Punya ide? Mari ngobrol</a></p>
+      </section>
+
+      <section class="about page-shell section-space" id="tentang" aria-labelledby="about-heading">
+        <p class="section-index text-muted">02 / Tentang</p>
+        <div class="about-grid grid gap-10 lg:grid-cols-2 lg:gap-20">
+          <h2 id="about-heading">Di balik setiap pixel, ada rasa ingin tahu.</h2>
+          <div>
+            <p class="about-description">Saya Daniel, seorang web developer yang senang mempertemukan desain dan teknologi. Saya membangun pengalaman web yang sederhana, fungsional, dan terasa tepat.</p>
+            <p class="profile-note text-muted">Profil awal — siap diisi dengan cerita dan pengalaman Anda.</p>
+            <dl class="skills-list">
+              <div class="skill-row"><dt><span class="skill-number">01</span> HTML5</dt><dd>Struktur yang bermakna</dd></div>
+              <div class="skill-row"><dt><span class="skill-number">02</span> Tailwind CSS</dt><dd>Desain yang responsif</dd></div>
+              <div class="skill-row"><dt><span class="skill-number">03</span> JavaScript</dt><dd>Interaksi yang hidup</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact page-shell" id="kontak" aria-labelledby="contact-heading">
+        <div class="contact-inner border-t border-line">
+          <p class="section-index text-muted">03 / Kontak</p>
+          <div class="contact-grid grid items-center gap-10 lg:grid-cols-[1.45fr_1fr]">
+            <h2 id="contact-heading">Punya ide menarik?<br /><span class="text-lime">Mari wujudkan.</span></h2>
+            <div class="contact-action">
+              <a class="button button-primary" href="https://github.com/Daniel-030501" target="_blank" rel="noopener noreferrer">Sapa di GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg><span class="sr-only"> (terbuka di tab baru)</span></a>
+              <p class="text-muted">Terbuka untuk percakapan dan kolaborasi.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-shell">
+      <div class="footer-inner flex flex-wrap items-center justify-between gap-6 border-t border-line">
+        <a class="footer-brand" href="#beranda" aria-label="Daniel, kembali ke beranda">daniel.</a>
+        <p class="text-muted">Dibangun dengan HTML5, Tailwind CSS &amp; JavaScript</p>
+        <a class="text-link footer-back" href="#top">Kembali ke atas <svg class="icon" aria-hidden="true"><use href="#arrow-up" /></svg></a>
+      </div>
+    </footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+      <div class="dialog-inner">
+        <div class="flex items-center justify-between gap-5">
+          <p class="section-index text-lime">Proyek konsep</p>
+          <button class="dialog-close round-link" type="button" data-dialog-close aria-label="Tutup detail proyek" autofocus><svg class="icon" aria-hidden="true"><use href="#close" /></svg></button>
+        </div>
+        <h2 id="dialog-title"></h2>
+        <p class="text-muted" id="dialog-description"></p>
+        <img class="dialog-image w-full" id="dialog-image" alt="" width="1200" height="800" />
+        <p class="dialog-note text-muted">Contoh eksplorasi desain. Belum ada demo publik atau repositori terpisah untuk proyek ini.</p>
+        <a class="text-link text-lime" href="https://github.com/Daniel-030501/portofolio-website" target="_blank" rel="noopener noreferrer">Lihat kode portofolio <svg class="icon" aria-hidden="true"><use href="#arrow-up-right" /></svg><span class="sr-only"> (terbuka di tab baru)</span></a>
+      </div>
+    </dialog>
+  </body>
+</html>
